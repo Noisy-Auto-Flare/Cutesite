@@ -1,0 +1,25 @@
+node_modules
+npm-debug.log
+.env
+.env.local
+.env.*.local
+.git
+.gitignore
+README.md
+.DS_Store
+*.log
+.vscode
+.idea
+*.swp
+*.swo
+*~
+data/*.db
+data/*.db-journal
+coverage
+.nyc_output
+dist
+build
+logs
+# Keep Caddyfile - it's needed for Caddy container
+!Caddyfile
+

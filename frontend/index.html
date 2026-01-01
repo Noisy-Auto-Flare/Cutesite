@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A cozy, cute space to share beautiful images">
+  <title>🌸 Cute Image Sharing</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <h1 class="title">🌸 Share Something Beautiful</h1>
+      <p class="subtitle">Paste an image URL below and let everyone enjoy it ✨</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Image Display Area -->
+      <div class="image-container" id="imageContainer">
+        <div class="image-placeholder" id="imagePlaceholder">
+          <div class="placeholder-content">
+            <div class="placeholder-icon">🖼️</div>
+            <p class="placeholder-text">No image yet... Share one below!</p>
+          </div>
+        </div>
+        <img id="displayImage" class="display-image" alt="Shared image" style="display: none;">
+        <div class="image-loading" id="imageLoading" style="display: none;">
+          <div class="loading-spinner"></div>
+          <p class="loading-text">Loading beautiful image...</p>
+        </div>
+      </div>
+
+      <!-- Input Form -->
+      <div class="input-section">
+        <form class="image-form" id="imageForm">
+          <div class="input-group">
+            <label for="imageUrl" class="input-label">Image URL</label>
+            <input
+              type="url"
+              id="imageUrl"
+              class="input-field"
+              placeholder="https://example.com/image.jpg"
+              required
+              autocomplete="off"
+            />
+            <p class="helper-text">✨ Paste any image URL you'd like to share</p>
+          </div>
+          <button type="submit" class="submit-button" id="submitButton">
+            <span class="button-text">Share Image</span>
+            <span class="button-icon">💕</span>
+          </button>
+        </form>
+        <div class="message" id="message" style="display: none;"></div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p class="footer-text">Made with 💕 for sharing beautiful moments</p>
+    </footer>
+  </div>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
+
